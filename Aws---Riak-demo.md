@@ -13,7 +13,12 @@ Goal:
  * Network rules aka Security Goals
  * Tags
 3. How to reach aws instances from JAVA
+ * Aws Java objects
+ * Small code walkthrough
 4. Short Riak introduction
+ * What is it for
+ * Why we are probably no going to use it
+ * Support (or the lack of it)
 5. Riak demo
 
 
